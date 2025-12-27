@@ -1,0 +1,21 @@
+# ComfyUI Nodes for Candy Dungeon Music Forge
+# Install these dependencies in your ComfyUI environment
+
+# Core ACE-Step dependencies
+ace-step[gui]>=0.1.0
+
+# Audio processing
+pydub>=0.25.1
+torchaudio>=2.0.0
+
+# Optional: Stem separation support
+audio-separator>=0.17.0
+
+# Model loading
+huggingface-hub>=0.19.0
+transformers>=4.36.0
+diffusers>=0.25.0
+
+# Utilities
+loguru>=0.7.0
+tqdm>=4.66.0

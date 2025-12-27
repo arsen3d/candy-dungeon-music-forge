@@ -11,6 +11,7 @@ Status: **v0.1**
 - Save and reuse **presets**
 - (Optional) **Stem separation** to rebalance vocals vs instrumentals
 - Train **ACE-Step LoRAs** from your own datasets
+- **NEW: Use ACE-Step in ComfyUI** with custom nodes (see `comfyui_nodes/` folder)
 - Dataset helpers:
   - Mass-create `_prompt.txt` / `_lyrics.txt` files
   - (Optional) Auto-tag datasets using **MuFun-ACEStep** (experimental)
@@ -102,9 +103,32 @@ CDMF includes tools to bulk-create these files (and optionally auto-generate the
 
 ## Experimental: MuFun-ACEStep dataset analyzer
 
-MuFun-ACEStep can auto-generate `_prompt.txt` and `_lyrics.txt` files from audio. It’s powerful but:
+MuFun-ACEStep can auto-generate `_prompt.txt` and `_lyrics.txt` files from audio. It's powerful but:
 - The model is large (tens of GB)
-- Outputs aren’t perfect—skim and correct weird tags/lyrics before training
+- Outputs aren't perfect—skim and correct weird tags/lyrics before training
+
+## ComfyUI Integration
+
+CDMF now includes **ComfyUI nodes** for seamless integration with ComfyUI workflows!
+
+### Features
+
+- **Text-to-Music Generation**: Create music directly in ComfyUI
+- **LoRA Support**: Apply custom LoRA adapters
+- **Audio-to-Audio**: Transform existing audio clips
+- **Retake/Repaint/Extend**: Edit specific sections of generated audio
+- **Full Parameter Control**: Access all ACE-Step generation parameters
+
+### Quick Start
+
+1. Copy or symlink the `comfyui_nodes` folder to your ComfyUI `custom_nodes/` directory
+2. Install dependencies: `pip install -r comfyui_nodes/requirements.txt`
+3. Restart ComfyUI
+4. Find nodes under "Candy Dungeon Music Forge" category
+
+See **[comfyui_nodes/README.md](comfyui_nodes/README.md)** for detailed installation and usage instructions.
+
+Try the example workflow: `comfyui_nodes/example_workflow.json`
 
 ## Troubleshooting
 
